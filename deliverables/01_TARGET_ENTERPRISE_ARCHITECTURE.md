@@ -23,56 +23,56 @@ OENEXA is designed as a poly-sovereign global ecosystem uniting high-performance
 
 ```mermaid
 graph TD
-    subgraph Edge Layer [Global Edge & Ingress: 62.210.92.60]
-        CF[Cloudflare Managed DNS & DDoS Mitigation]
-        Caddy[Caddy Edge Gateway & Automated ACME TLS]
+    subgraph EdgeLayer["Edge Layer: Global Edge & Ingress (62.210.92.60)"]
+        CF["Cloudflare Managed DNS & DDoS Mitigation"]
+        Caddy["Caddy Edge Gateway & Automated ACME TLS"]
     end
 
-    subgraph Client Experience Layer [Universal Portal]
-        UI[oenexa-ui: app.oenexa.com]
-        PortalRoutes[Routes: /dashboard, /exchange, /wallet, /pay, /blockchain, /ai, /oengo, /settings]
+    subgraph ClientLayer["Client Experience Layer: Universal Portal"]
+        UI["oenexa-ui: app.oenexa.com"]
+        PortalRoutes["Routes: /dashboard, /exchange, /wallet, /pay, /blockchain, /ai, /oengo, /settings"]
     end
 
-    subgraph Shared Platform Layer [oenexa-platform]
-        Tokens[@oenexa/design-tokens]
-        Shell[@oenexa/ui-shell]
-        AuthSDK[@oenexa/auth-sdk]
-        EventSchemas[@oenexa/event-schemas]
-        Contracts[@oenexa/api-contracts]
+    subgraph PlatformLayer["Shared Platform Layer: oenexa-platform"]
+        Tokens["@oenexa/design-tokens"]
+        Shell["@oenexa/ui-shell"]
+        AuthSDK["@oenexa/auth-sdk"]
+        EventSchemas["@oenexa/event-schemas"]
+        Contracts["@oenexa/api-contracts"]
     end
 
-    subgraph Sovereign Identity Domain [oenexa-identity]
-        IAM[id.oenexa.com / Spring Boot SSO Core]
-        JWKS[RSA RS256 JWKS Endpoint]
-        OIDC[OIDC Discovery RFC 8414]
+    subgraph IdentityDomain["Sovereign Identity Domain: oenexa-identity"]
+        IAM["id.oenexa.com / Spring Boot SSO Core"]
+        JWKS["RSA RS256 JWKS Endpoint"]
+        OIDC["OIDC Discovery RFC 8414"]
     end
 
-    subgraph FinTech & Exchange Domains
-        Wallet[oenexa-wallet: Double-entry Ledger & Custody]
-        Pay[oenexa-pay: Tri-rail Settlement Engine]
-        Exchange[oenexa-exchange: FIFO Orderbook Engine]
-        Market[oenexa-market-data: OHLCV & Ticker Aggregator]
-        Liquidity[oenexa-liquidity: xy=k Constant Product AMM]
+    subgraph FinTechDomains["FinTech & Exchange Domains"]
+        Wallet["oenexa-wallet: Double-entry Ledger & Custody"]
+        Pay["oenexa-pay: Tri-rail Settlement Engine"]
+        Exchange["oenexa-exchange: FIFO Orderbook Engine"]
+        Market["oenexa-market-data: OHLCV & Ticker Aggregator"]
+        Liquidity["oenexa-liquidity: xy=k Constant Product AMM"]
     end
 
-    subgraph Sovereign Blockchain Layer
-        Node[oenexa-node: G1 Native Chain RPC rpc.oenexa.com]
-        Validator[oenexa-validator: PoS Slashing & Consensus]
-        Explorer[oenexa-explorer: Explorer GUI]
-        ContractsL1[oenexa-contracts: 1B ONXC & ZK Shielded]
+    subgraph BlockchainLayer["Sovereign Blockchain Layer"]
+        Node["oenexa-node: Layer-1 Chain RPC rpc.oenexa.com"]
+        Validator["oenexa-validator: BFT Staking & Slashing"]
+        Explorer["oenexa-explorer: Explorer GUI"]
+        ContractsL1["oenexa-contracts: ONXC & ZK Shielded"]
     end
 
-    subgraph AI Intelligence Layer
-        RAG[oenexa-rag: 256-dim Vector Embeddings]
-        Agents[oenexa-agents: Multi-agent Task Swarm]
-        AICore[oenexa-ai-core: Neural Orchestration]
+    subgraph AILayer["AI Intelligence Layer"]
+        RAG["oenexa-rag: 256-dim Vector Embeddings"]
+        Agents["oenexa-agents: Multi-agent Task Swarm"]
+        AICore["oenexa-ai-core: Neural Orchestration"]
     end
 
-    subgraph Quick-Commerce Ecosystem [OENGO Domain]
-        Cust[oengo-customer: Quick Basket & Checkout]
-        Merch[oengo-merchant: Kitchen & Catalogue Management]
-        Driver[oengo-driver: Courier Dispatch & Milestone Tracking]
-        Admin[oengo-admin: Merchant KYB & Dispute Arbitration]
+    subgraph QuickCommerce["Quick-Commerce Ecosystem: OENGO Domain"]
+        Cust["oengo-customer: Quick Basket & Checkout"]
+        Merch["oengo-merchant: Kitchen & Catalogue Management"]
+        Driver["oengo-driver: Courier Dispatch & Milestone Tracking"]
+        Admin["oengo-admin: Merchant KYB & Dispute Arbitration"]
     end
 
     CF --> Caddy
