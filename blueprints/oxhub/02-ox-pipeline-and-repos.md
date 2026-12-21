@@ -1,6 +1,6 @@
 # OX Engine & OXHUB — CI/CD Pipeline & Repository Structure
 
-> Part of the [OXHUB Enterprise Specification](../OX_ENGINE_AND_OENEXAHUB_ENTERPRISE_SPECIFICATION.md).
+> Part of the [OXHUB Enterprise Specification](./README.md).
 
 ## 3. CI/CD Architecture: The OX Pipeline System
 

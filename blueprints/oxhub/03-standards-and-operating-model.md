@@ -1,6 +1,6 @@
 # OX Engine & OXHUB — Development Standards & Operating Model
 
-> Part of the [OXHUB Enterprise Specification](../OX_ENGINE_AND_OENEXAHUB_ENTERPRISE_SPECIFICATION.md).
+> Part of the [OXHUB Enterprise Specification](./README.md).
 
 ## 5. Development Standards & Repository Mandates
 

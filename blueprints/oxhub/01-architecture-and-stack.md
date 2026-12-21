@@ -1,6 +1,6 @@
 # OX Engine & OXHUB — Executive Mandate & Technology Stack
 
-> Part of the [OXHUB Enterprise Specification](../OX_ENGINE_AND_OENEXAHUB_ENTERPRISE_SPECIFICATION.md).
+> Part of the [OXHUB Enterprise Specification](./README.md).
 
 ## 1. Executive Summary & Architectural Mandate
 

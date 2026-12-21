@@ -3,7 +3,7 @@
 - **Status**: ACCEPTED
 - **Date**: 2026-11-27
 - **Author**: OX Agent
-- **Context**: Supersedes generic fallback defaults in the OXHUB Master Prompt (Rule 7) to align with the existing, ratified OENEXA OX Engine stack (`OX_ENGINE_AND_OENEXAHUB_ENTERPRISE_SPECIFICATION.md` and `ADR-005`).
+- **Context**: Supersedes generic fallback defaults in the OXHUB Master Prompt (Rule 7) to align with the existing, ratified OENEXA OX Engine stack (`blueprints/oxhub/README.md` and `ADR-005`).
 
 ## 1. Context
 During OXHUB reverse-engineering (Phase 0), 12 `ox-*` repositories are already implemented and deployed on the bare-metal VPS using a Go + Next.js/TypeScript + PostgreSQL + Redis + Docker + Caddy stack. Meanwhile, existing business-domain AI services (`oenexa-ai-core`) run on Java. A clear ADR is required so no unintended dual-stack fragmentation occurs within OXHUB.

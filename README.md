@@ -14,7 +14,7 @@ The complete enterprise architecture across all 24 deliverables is maintained at
 - [`OENEXA_DEVELOPER_AND_AI_AGENT_GOVERNANCE_STANDARD.md`](./blueprints/OENEXA_DEVELOPER_AND_AI_AGENT_GOVERNANCE_STANDARD.md) — Engineering & AI agent governance invariants (`STD-ARC-2026-004`)
 - [`DOMAIN_AND_PORTAL_DEVELOPMENT_PLAN.md`](./blueprints/DOMAIN_AND_PORTAL_DEVELOPMENT_PLAN.md) — Canonical OENEXA domain & portal routing matrix
 - [`OENEXA_BANKING_GRADE_CUSTODY_AND_TRADING_PLATFORM_SPECIFICATION.md`](./blueprints/OENEXA_BANKING_GRADE_CUSTODY_AND_TRADING_PLATFORM_SPECIFICATION.md) ([feature docs](./blueprints/custody-and-trading/)) — Custody & exchange specification
-- [`OX_ENGINE_AND_OENEXAHUB_BLUEPRINT.md`](./blueprints/OX_ENGINE_AND_OENEXAHUB_BLUEPRINT.md) & [`OX_ENGINE_AND_OENEXAHUB_ENTERPRISE_SPECIFICATION.md`](./blueprints/OX_ENGINE_AND_OENEXAHUB_ENTERPRISE_SPECIFICATION.md) ([feature docs](./blueprints/oxhub/)) — OX Engine & OXHUB specs
+- [`OX_ENGINE_AND_OENEXAHUB_BLUEPRINT.md`](./blueprints/OX_ENGINE_AND_OENEXAHUB_BLUEPRINT.md) & [`OXHUB Specifications`](./blueprints/oxhub/README.md) — OX Engine & OXHUB specs
 
 ## 3. Architectural Decision Records (ADRs)
 - [`ADR-001: Pure GitOps & Single Portal Entry Point (`app.oenexa.com`)`](./adrs/ADR-001-pure-gitops-and-single-portal-entrypoint.md)
@@ -25,9 +25,4 @@ The complete enterprise architecture across all 24 deliverables is maintained at
 - [`ADR-006: OXHUB & OX Engine Platform Technology Stack`](./adrs/ADR-006-oxhub-technology-stack.md)
 
 ## Documentation
-- [Documentation Index](docs/README.md)
-- [Architecture](docs/ARCHITECTURE.md)
-- [API Specification](docs/API.md)
-- [Changelog](docs/CHANGELOG.md)
-- [Security](docs/SECURITY.md)
-- [Roadmap](docs/ROADMAP.md)
+- [Architecture & Operations Baseline](docs/ARCHITECTURE.md)

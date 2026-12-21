@@ -1,6 +1,6 @@
 # OX Engine & OXHUB — Release Maturity Model & Ecosystem Topology
 
-> Part of the [OXHUB Enterprise Specification](../OX_ENGINE_AND_OENEXAHUB_ENTERPRISE_SPECIFICATION.md).
+> Part of the [OXHUB Enterprise Specification](./README.md).
 
 ## 7. Release Maturity Model (10 Levels of Excellence)
 
