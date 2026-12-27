@@ -23,6 +23,7 @@ The complete enterprise architecture across all 24 deliverables is maintained at
 - [`ADR-004: Pure Autonomous Polyrepo Isolation, Database-per-Service & API-Only Communication`](./adrs/ADR-004-pure-autonomous-polyrepo-and-api-only-inter-service-communication.md)
 - [`ADR-005: OX Engine & OENEXAHUB Unified Engineering Operating System`](./adrs/ADR-005-ox-engine-oenexahub-engineering-operating-system.md)
 - [`ADR-006: OXHUB & OX Engine Platform Technology Stack`](./adrs/ADR-006-oxhub-technology-stack.md)
+- [`ADR-007: ONX Chain Mainnet Hardening, Canonical ONXTX01 Codec, Cross-Chain WrappedONXC & Edge Proxy Topology`](./adrs/ADR-007-onx-chain-mainnet-hardening-wire-codec-and-cross-chain-bridge.md)
 
 ## Documentation
 - [Architecture & Operations Baseline](docs/ARCHITECTURE.md)
